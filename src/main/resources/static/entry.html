@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>录入评价 - 学生综合素质评价系统</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <a href="/" class="back-link">← 返回首页</a>
+            <h1>📝 学生评价录入</h1>
+            <p class="subtitle">逐个录入学生各维度分数</p>
+        </header>
+
+        <nav class="nav-bar">
+            <a href="/" class="nav-item">🏠 首页</a>
+            <a href="/entry" class="nav-item active">📝 录入评价</a>
+            <a href="/entry/batch" class="nav-item">📊 批量录入</a>
+            <a href="/entry/single" class="nav-item">🎯 单维度录入</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="section">
+                <div class="entry-form-container">
+                    <form id="entryForm" class="entry-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="classSelect">选择班级</label>
+                                <select id="classSelect">
+                                    <option value="">请选择班级</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentSelect">选择学生</label>
+                                <select id="studentSelect">
+                                    <option value="">请先选择班级</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="semesterSelect">学期</label>
+                                <select id="semesterSelect">
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="score-inputs" id="scoreInputs">
+                            <p class="hint">请先选择学生</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="commentInput">班主任评语</label>
+                            <textarea id="commentInput" rows="4" placeholder="请输入评语..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">💾 保存</button>
+                            <button type="reset" class="btn btn-secondary">🔄 重置</button>
+                        </div>
+
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 学生综合素质评价系统 · 用数据记录成长</p>
+        </footer>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/entry.js"></script>
+</body>
+</html>

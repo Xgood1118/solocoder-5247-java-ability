@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>批量录入 - 学生综合素质评价系统</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <a href="/" class="back-link">← 返回首页</a>
+            <h1>📊 班级批量录入</h1>
+            <p class="subtitle">年级主任一次录完一个班</p>
+        </header>
+
+        <nav class="nav-bar">
+            <a href="/" class="nav-item">🏠 首页</a>
+            <a href="/entry" class="nav-item">📝 录入评价</a>
+            <a href="/entry/batch" class="nav-item active">📊 批量录入</a>
+            <a href="/entry/single" class="nav-item">🎯 单维度录入</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="section">
+                <div class="entry-form-container">
+                    <form id="batchForm" class="entry-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="classSelect">选择班级</label>
+                                <select id="classSelect">
+                                    <option value="">请选择班级</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="semesterSelect">学期</label>
+                                <select id="semesterSelect">
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="batch-table-container" id="batchTableContainer">
+                            <p class="hint">请先选择班级</p>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">💾 保存全部</button>
+                            <button type="button" id="fillExampleBtn" class="btn btn-secondary">📝 填充示例</button>
+                        </div>
+
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 学生综合素质评价系统 · 用数据记录成长</p>
+        </footer>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/entry-batch.js"></script>
+</body>
+</html>

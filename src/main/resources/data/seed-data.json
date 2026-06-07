@@ -1,0 +1,415 @@
+{
+  "currentSemester": "2025-2026学年第二学期",
+  "previousSemester": "2025-2026学年第一学期",
+
+  "dimensions": [
+    { "code": "academic", "name": "学业成绩", "weight": 0.40, "maxScore": 100 },
+    { "code": "moral", "name": "品德表现", "weight": 0.15, "maxScore": 100 },
+    { "code": "physical", "name": "体育达标", "weight": 0.15, "maxScore": 100 },
+    { "code": "art", "name": "艺术素养", "weight": 0.10, "maxScore": 100 },
+    { "code": "labor", "name": "劳动实践", "weight": 0.10, "maxScore": 100 },
+    { "code": "innovation", "name": "创新意识", "weight": 0.10, "maxScore": 100 }
+  ],
+
+  "gradeRules": [
+    { "grade": "A", "description": "优秀", "minScore": 90, "maxScore": 100 },
+    { "grade": "B", "description": "良好", "minScore": 75, "maxScore": 89.99 },
+    { "grade": "C", "description": "合格", "minScore": 60, "maxScore": 74.99 },
+    { "grade": "D", "description": "待改进", "minScore": 0, "maxScore": 59.99 }
+  ],
+
+  "classes": [
+    { "classId": "G2024-C01", "className": "高一(1)班", "grade": 10, "headTeacher": "张老师", "studentCount": 5 },
+    { "classId": "G2024-C02", "className": "高一(2)班", "grade": 10, "headTeacher": "李老师", "studentCount": 4 },
+    { "classId": "G2023-C01", "className": "高二(1)班", "grade": 11, "headTeacher": "王老师", "studentCount": 3 }
+  ],
+
+  "students": [
+    { "studentId": "20240101", "name": "张明", "gender": "男", "classId": "G2024-C01", "className": "高一(1)班", "grade": 10 },
+    { "studentId": "20240102", "name": "李娜", "gender": "女", "classId": "G2024-C01", "className": "高一(1)班", "grade": 10 },
+    { "studentId": "20240103", "name": "王磊", "gender": "男", "classId": "G2024-C01", "className": "高一(1)班", "grade": 10 },
+    { "studentId": "20240104", "name": "刘芳", "gender": "女", "classId": "G2024-C01", "className": "高一(1)班", "grade": 10 },
+    { "studentId": "20240105", "name": "陈杰", "gender": "男", "classId": "G2024-C01", "className": "高一(1)班", "grade": 10 },
+
+    { "studentId": "20240201", "name": "赵雪", "gender": "女", "classId": "G2024-C02", "className": "高一(2)班", "grade": 10 },
+    { "studentId": "20240202", "name": "孙强", "gender": "男", "classId": "G2024-C02", "className": "高一(2)班", "grade": 10 },
+    { "studentId": "20240203", "name": "周婷", "gender": "女", "classId": "G2024-C02", "className": "高一(2)班", "grade": 10 },
+    { "studentId": "20240204", "name": "吴昊", "gender": "男", "classId": "G2024-C02", "className": "高一(2)班", "grade": 10 },
+
+    { "studentId": "20230101", "name": "郑伟", "gender": "男", "classId": "G2023-C01", "className": "高二(1)班", "grade": 11 },
+    { "studentId": "20230102", "name": "黄丽", "gender": "女", "classId": "G2023-C01", "className": "高二(1)班", "grade": 11 },
+    { "studentId": "20230103", "name": "林涛", "gender": "男", "classId": "G2023-C01", "className": "高二(1)班", "grade": 11 }
+  ],
+
+  "evaluationRecords": [
+    {
+      "recordId": "20240101_2025-2026学年第一学期",
+      "studentId": "20240101",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 85,
+        "moral": 90,
+        "physical": 78,
+        "art": 82,
+        "labor": 88,
+        "innovation": 75
+      },
+      "comment": "上学期表现良好，学习态度端正，体育方面需加强。",
+      "version": 1
+    },
+    {
+      "recordId": "20240101_2025-2026学年第二学期",
+      "studentId": "20240101",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 92,
+        "moral": 93,
+        "physical": 85,
+        "art": 88,
+        "labor": 90,
+        "innovation": 82
+      },
+      "comment": "本学期进步明显，各科均衡发展，尤其在学业和创新方面有较大提升。继续保持！",
+      "version": 1
+    },
+    {
+      "recordId": "20240102_2025-2026学年第一学期",
+      "studentId": "20240102",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 95,
+        "moral": 88,
+        "physical": 70,
+        "art": 92,
+        "labor": 80,
+        "innovation": 85
+      },
+      "comment": "上学期学业和艺术表现突出，体育需要加强。",
+      "version": 1
+    },
+    {
+      "recordId": "20240102_2025-2026学年第二学期",
+      "studentId": "20240102",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 96,
+        "moral": 90,
+        "physical": 76,
+        "art": 94,
+        "labor": 85,
+        "innovation": 88
+      },
+      "comment": "品学兼优，艺术素养突出。体育有进步，但仍有提升空间。",
+      "version": 1
+    },
+    {
+      "recordId": "20240103_2025-2026学年第一学期",
+      "studentId": "20240103",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 72,
+        "moral": 85,
+        "physical": 92,
+        "art": 70,
+        "labor": 82,
+        "innovation": 68
+      },
+      "comment": "体育特长明显，学习需要更加努力。",
+      "version": 1
+    },
+    {
+      "recordId": "20240103_2025-2026学年第二学期",
+      "studentId": "20240103",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 78,
+        "moral": 87,
+        "physical": 94,
+        "art": 72,
+        "labor": 85,
+        "innovation": 75
+      },
+      "comment": "体育成绩优异，学习有进步。希望在学业上多下功夫，全面发展。",
+      "version": 1
+    },
+    {
+      "recordId": "20240104_2025-2026学年第一学期",
+      "studentId": "20240104",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 88,
+        "moral": 92,
+        "physical": 80,
+        "art": 85,
+        "labor": 90,
+        "innovation": 78
+      },
+      "comment": "各方面均衡发展，表现优秀。",
+      "version": 1
+    },
+    {
+      "recordId": "20240104_2025-2026学年第二学期",
+      "studentId": "20240104",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 90,
+        "moral": 94,
+        "physical": 83,
+        "art": 88,
+        "labor": 92,
+        "innovation": 85
+      },
+      "comment": "全面发展的好学生，品德表现尤为突出。",
+      "version": 1
+    },
+    {
+      "recordId": "20240105_2025-2026学年第一学期",
+      "studentId": "20240105",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 65,
+        "moral": 78,
+        "physical": 88,
+        "art": 60,
+        "labor": 75,
+        "innovation": 70
+      },
+      "comment": "学习基础薄弱，需要加强。体育不错。",
+      "version": 1
+    },
+    {
+      "recordId": "20240105_2025-2026学年第二学期",
+      "studentId": "20240105",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 70,
+        "moral": 82,
+        "physical": 90,
+        "art": 65,
+        "labor": 78,
+        "innovation": 72
+      },
+      "comment": "有进步，但学业仍需努力。体育表现很好。",
+      "version": 1
+    },
+
+    {
+      "recordId": "20240201_2025-2026学年第一学期",
+      "studentId": "20240201",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 90,
+        "moral": 85,
+        "physical": 75,
+        "art": 95,
+        "labor": 80,
+        "innovation": 82
+      },
+      "comment": "艺术天赋很高，学业也不错。",
+      "version": 1
+    },
+    {
+      "recordId": "20240201_2025-2026学年第二学期",
+      "studentId": "20240201",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 92,
+        "moral": 88,
+        "physical": 78,
+        "art": 97,
+        "labor": 83,
+        "innovation": 86
+      },
+      "comment": "艺术方面非常突出，是班级的文艺骨干。继续保持！",
+      "version": 1
+    },
+    {
+      "recordId": "20240202_2025-2026学年第一学期",
+      "studentId": "20240202",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 78,
+        "moral": 80,
+        "physical": 90,
+        "art": 72,
+        "labor": 85,
+        "innovation": 90
+      },
+      "comment": "创新能力强，动手能力好。",
+      "version": 1
+    },
+    {
+      "recordId": "20240202_2025-2026学年第二学期",
+      "studentId": "20240202",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 82,
+        "moral": 83,
+        "physical": 92,
+        "art": 75,
+        "labor": 88,
+        "innovation": 93
+      },
+      "comment": "创新意识很强，科技比赛取得了好成绩。继续努力！",
+      "version": 1
+    },
+    {
+      "recordId": "20240203_2025-2026学年第一学期",
+      "studentId": "20240203",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 85,
+        "moral": 92,
+        "physical": 82,
+        "art": 80,
+        "labor": 92,
+        "innovation": 78
+      },
+      "comment": "品德优秀，劳动积极。",
+      "version": 1
+    },
+    {
+      "recordId": "20240203_2025-2026学年第二学期",
+      "studentId": "20240203",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 87,
+        "moral": 94,
+        "physical": 85,
+        "art": 82,
+        "labor": 94,
+        "innovation": 80
+      },
+      "comment": "品德和劳动方面都是同学们的榜样。",
+      "version": 1
+    },
+    {
+      "recordId": "20240204_2025-2026学年第一学期",
+      "studentId": "20240204",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 55,
+        "moral": 70,
+        "physical": 65,
+        "art": 50,
+        "labor": 60,
+        "innovation": 58
+      },
+      "comment": "基础薄弱，需要全面加强。",
+      "version": 1
+    },
+    {
+      "recordId": "20240204_2025-2026学年第二学期",
+      "studentId": "20240204",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 62,
+        "moral": 75,
+        "physical": 70,
+        "art": 58,
+        "labor": 68,
+        "innovation": 65
+      },
+      "comment": "有进步，但仍需努力。老师相信你可以做得更好！",
+      "version": 1
+    },
+
+    {
+      "recordId": "20230101_2025-2026学年第一学期",
+      "studentId": "20230101",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 88,
+        "moral": 90,
+        "physical": 85,
+        "art": 78,
+        "labor": 85,
+        "innovation": 90
+      },
+      "comment": "综合素质全面，表现优秀。",
+      "version": 1
+    },
+    {
+      "recordId": "20230101_2025-2026学年第二学期",
+      "studentId": "20230101",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 90,
+        "moral": 92,
+        "physical": 88,
+        "art": 82,
+        "labor": 88,
+        "innovation": 93
+      },
+      "comment": "作为高二学长，各方面都起到了表率作用。",
+      "version": 1
+    },
+    {
+      "recordId": "20230102_2025-2026学年第一学期",
+      "studentId": "20230102",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 92,
+        "moral": 88,
+        "physical": 72,
+        "art": 90,
+        "labor": 78,
+        "innovation": 85
+      },
+      "comment": "学业优秀，艺术特长明显。",
+      "version": 1
+    },
+    {
+      "recordId": "20230102_2025-2026学年第二学期",
+      "studentId": "20230102",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 94,
+        "moral": 90,
+        "physical": 76,
+        "art": 92,
+        "labor": 82,
+        "innovation": 88
+      },
+      "comment": "学业艺术双优，体育有进步。继续加油！",
+      "version": 1
+    },
+    {
+      "recordId": "20230103_2025-2026学年第一学期",
+      "studentId": "20230103",
+      "semester": "2025-2026学年第一学期",
+      "dimensionScores": {
+        "academic": 70,
+        "moral": 82,
+        "physical": 95,
+        "art": 65,
+        "labor": 80,
+        "innovation": 72
+      },
+      "comment": "体育健将，学习要加油。",
+      "version": 1
+    },
+    {
+      "recordId": "20230103_2025-2026学年第二学期",
+      "studentId": "20230103",
+      "semester": "2025-2026学年第二学期",
+      "dimensionScores": {
+        "academic": 75,
+        "moral": 85,
+        "physical": 96,
+        "art": 68,
+        "labor": 83,
+        "innovation": 76
+      },
+      "comment": "体育成绩突出，学习稳步提升。继续努力！",
+      "version": 1
+    }
+  ],
+
+  "tokenMappings": [
+    { "token": "stu-zhangming", "type": "student", "targetId": "20240101" },
+    { "token": "stu-lina", "type": "student", "targetId": "20240102" },
+    { "token": "class-g101", "type": "class", "targetId": "G2024-C01" },
+    { "token": "class-g102", "type": "class", "targetId": "G2024-C02" }
+  ]
+}

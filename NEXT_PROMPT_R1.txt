@@ -1,0 +1,5 @@
+系统整体跑起来没问题，6 个维度 + 权重 + 等级规则都符合 PROMPT（40/15/15/10/10/10，90+ A / 75-89.99 B / 60-74.99 C / <60 D），雷达图 / 成长曲线 PNG 都能下（radar 20073 bytes、growth 14540 bytes），PDF / Excel 导出也通（PDF 14927 bytes 用 RFC 5987 编码中文文件名避开了 5242/5244 那个坑），token 解析 OK，前端首页班级列表 + 维度权重 + 等级说明都渲染正常，没 JS 报错。
+
+但录入这一块两条主路径直接 500。后端日志两个接口都抛同一个错：`java.lang.ClassCastException: class java.lang.Integer cannot be cast to class java.lang.Double`。班主任在页面上一个一个录（POST /api/evaluation/{studentId}）—— JSON body 里 `"academic": 88` 写的是整数 88，Jackson 反序列化出来是 Integer 不是 Double，Controller 里直接 `(Map<String, Double>) body.get("scores")` 强转就炸了。年级主任批量录（POST /api/evaluation/class/{classId}/batch）也是同样原因 500。只有"任课老师单维度录入"那条路（POST /api/evaluation/{studentId}/dimension/{dimensionCode}）是好的——那个接口用了 `((Number) body.get("score")).doubleValue()`，避开了这个雷。
+
+实测复现：POST /api/evaluation/20240103 body 写 6 个整数分数 + comment → 500；POST /api/evaluation/class/G2024-C02/batch body 写 2 个学生的分数 map → 500。结果就是 PROMPT 里说的"班主任能在页面上一个一个录"和"年级主任能批量录"这两条主路径根本走不通，录不进数据后续雷达图 / 成长曲线 / 报告导出都验不了（种子数据看着挺像样但一改就炸）。检查修复一下。

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生报告 - 学生综合素质评价系统</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <a href="/" class="back-link" id="backLink">← 返回</a>
+            <h1>📋 学生综合素质评价报告</h1>
+        </header>
+
+        <nav class="nav-bar">
+            <a href="/" class="nav-item">🏠 首页</a>
+            <a href="/entry" class="nav-item">📝 录入评价</a>
+            <a href="/entry/batch" class="nav-item">📊 批量录入</a>
+            <a href="/entry/single" class="nav-item">🎯 单维度录入</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="section">
+                <div class="report-header">
+                    <div class="student-info">
+                        <h2 id="studentName">学生姓名</h2>
+                        <div class="info-row">
+                            <span class="info-label">学号：</span>
+                            <span id="studentId"></span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">班级：</span>
+                            <span id="studentClass"></span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">学期：</span>
+                            <select id="semesterSelect">
+                            </select>
+                        </div>
+                    </div>
+                    <div class="grade-summary">
+                        <div class="grade-badge" id="gradeBadge">
+                            <span class="grade-letter">--</span>
+                            <span class="grade-desc">暂无</span>
+                        </div>
+                        <div class="score-badge">
+                            <span class="score-label">综合分</span>
+                            <span class="score-value" id="weightedScore">--</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="export-actions">
+                    <a href="#" id="exportPdfBtn" class="btn btn-primary">📄 导出PDF</a>
+                </div>
+            </section>
+
+            <section class="section chart-section">
+                <h2>🎯 六维能力雷达图</h2>
+                <div class="chart-container">
+                    <canvas id="radarChart"></canvas>
+                </div>
+            </section>
+
+            <section class="section chart-section">
+                <h2>📈 成长对比图</h2>
+                <p class="hint">本学期与上学期对比，绿色表示进步，红色表示退步</p>
+                <div class="chart-container">
+                    <canvas id="growthChart"></canvas>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>📊 各维度得分明细</h2>
+                <div class="score-table-container">
+                    <table class="score-table" id="scoreTable">
+                        <thead>
+                            <tr>
+                                <th>维度</th>
+                                <th>权重</th>
+                                <th>上学期</th>
+                                <th>本学期</th>
+                                <th>变化</th>
+                                <th>加权分</th>
+                            </tr>
+                        </thead>
+                        <tbody id="scoreTableBody">
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>💬 班主任评语</h2>
+                <div class="comment-box" id="commentBox">
+                    <p id="commentText">暂无评语</p>
+                </div>
+                <div class="signature-area">
+                    <span>班主任签字：_______________</span>
+                    <span>日期：_______________</span>
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 学生综合素质评价系统 · 用数据记录成长</p>
+        </footer>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/student.js"></script>
+</body>
+</html>
