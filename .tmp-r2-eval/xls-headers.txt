@@ -1,0 +1,6 @@
+HTTP/1.1 200 
+Content-Disposition: attachment; filename*=UTF-8''%E7%8F%AD%E7%BA%A7%E8%AF%84%E4%BB%B7%E6%95%B0%E6%8D%AE_G2024-C01.xlsx
+Content-Type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+Content-Length: 5545
+Date: Sun, 07 Jun 2026 09:33:56 GMT
+

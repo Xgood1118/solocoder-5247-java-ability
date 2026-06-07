@@ -86,7 +86,8 @@ public class EvaluationController {
         }
 
         @SuppressWarnings("unchecked")
-        Map<String, Double> scores = (Map<String, Double>) body.get("scores");
+        Map<String, Object> rawScores = (Map<String, Object>) body.get("scores");
+        Map<String, Double> scores = toDoubleMap(rawScores);
         String comment = (String) body.get("comment");
 
         try {
@@ -141,7 +142,13 @@ public class EvaluationController {
         }
 
         @SuppressWarnings("unchecked")
-        Map<String, Map<String, Double>> studentScores = (Map<String, Map<String, Double>>) body.get("studentScores");
+        Map<String, Map<String, Object>> rawStudentScores = (Map<String, Map<String, Object>>) body.get("studentScores");
+        Map<String, Map<String, Double>> studentScores = new HashMap<>();
+        if (rawStudentScores != null) {
+            for (Map.Entry<String, Map<String, Object>> entry : rawStudentScores.entrySet()) {
+                studentScores.put(entry.getKey(), toDoubleMap(entry.getValue()));
+            }
+        }
 
         evaluationService.batchUpdateClass(classId, semester, studentScores);
 
@@ -198,5 +205,21 @@ public class EvaluationController {
     @GetMapping("/token/{token}")
     public TokenMapping resolveToken(@PathVariable String token) {
         return evaluationService.resolveToken(token);
+    }
+
+    private Map<String, Double> toDoubleMap(Map<String, Object> rawMap) {
+        Map<String, Double> result = new HashMap<>();
+        if (rawMap == null) {
+            return result;
+        }
+        for (Map.Entry<String, Object> entry : rawMap.entrySet()) {
+            Object val = entry.getValue();
+            if (val instanceof Number) {
+                result.put(entry.getKey(), ((Number) val).doubleValue());
+            } else if (val == null) {
+                result.put(entry.getKey(), null);
+            }
+        }
+        return result;
     }
 }

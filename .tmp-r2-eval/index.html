@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生综合素质评价系统</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <h1>🎓 学生综合素质评价系统</h1>
+            <p class="subtitle">全面评估，助力成长</p>
+        </header>
+
+        <nav class="nav-bar">
+            <a href="/" class="nav-item active">🏠 首页</a>
+            <a href="/entry" class="nav-item">📝 录入评价</a>
+            <a href="/entry/batch" class="nav-item">📊 批量录入</a>
+            <a href="/entry/single" class="nav-item">🎯 单维度录入</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="section">
+                <h2>📚 班级列表</h2>
+                <div class="class-grid" id="classGrid">
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>📋 等级说明</h2>
+                <div class="grade-rules" id="gradeRules">
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>📐 维度权重</h2>
+                <div class="dimensions" id="dimensions">
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 学生综合素质评价系统 · 用数据记录成长</p>
+        </footer>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/index.js"></script>
+</body>
+</html>

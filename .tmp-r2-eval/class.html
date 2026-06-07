@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>班级评价 - 学生综合素质评价系统</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <a href="/" class="back-link">← 返回首页</a>
+            <h1 id="classTitle">班级评价</h1>
+            <p class="subtitle" id="classSubtitle"></p>
+        </header>
+
+        <nav class="nav-bar">
+            <a href="/" class="nav-item">🏠 首页</a>
+            <a href="/entry" class="nav-item">📝 录入评价</a>
+            <a href="/entry/batch" class="nav-item">📊 批量录入</a>
+            <a href="/entry/single" class="nav-item">🎯 单维度录入</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="section">
+                <div class="class-actions">
+                    <div class="semester-selector">
+                        <label for="semesterSelect">学期：</label>
+                        <select id="semesterSelect">
+                        </select>
+                    </div>
+                    <div class="action-buttons">
+                        <a href="#" id="exportExcelBtn" class="btn btn-primary">📥 导出Excel</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>👨‍🎓 学生雷达图</h2>
+                <p class="hint">点击学生卡片查看完整报告</p>
+                <div class="student-grid" id="studentGrid">
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>📊 班级汇总</h2>
+                <div class="class-summary" id="classSummary">
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 学生综合素质评价系统 · 用数据记录成长</p>
+        </footer>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/class.js"></script>
+</body>
+</html>

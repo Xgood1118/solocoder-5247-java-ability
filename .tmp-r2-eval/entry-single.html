@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单维度录入 - 学生综合素质评价系统</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <a href="/" class="back-link">← 返回首页</a>
+            <h1>🎯 单维度录入</h1>
+            <p class="subtitle">任课老师录入自己负责的维度</p>
+        </header>
+
+        <nav class="nav-bar">
+            <a href="/" class="nav-item">🏠 首页</a>
+            <a href="/entry" class="nav-item">📝 录入评价</a>
+            <a href="/entry/batch" class="nav-item">📊 批量录入</a>
+            <a href="/entry/single" class="nav-item active">🎯 单维度录入</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="section">
+                <div class="entry-form-container">
+                    <form id="singleDimensionForm" class="entry-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dimensionSelect">选择维度</label>
+                                <select id="dimensionSelect">
+                                    <option value="">请选择维度</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="classSelect">选择班级</label>
+                                <select id="classSelect">
+                                    <option value="">请选择班级</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="semesterSelect">学期</label>
+                                <select id="semesterSelect">
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="batch-table-container" id="batchTableContainer">
+                            <p class="hint">请先选择维度和班级</p>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">💾 保存全部</button>
+                        </div>
+
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <p>© 2026 学生综合素质评价系统 · 用数据记录成长</p>
+        </footer>
+    </div>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/entry-single.js"></script>
+</body>
+</html>
